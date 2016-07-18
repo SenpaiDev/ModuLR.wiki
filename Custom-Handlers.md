@@ -1,6 +1,17 @@
 Want to add even more features to this library but dont feel like forking and recompiling? well dont worry we tourgh of your lazy ass!
 
 
+First lets make your annotation.
+Make a new @interface in a new class file like this.
+```java
+package mywesomeproject.Myannotations;
+
+@Retention(RetentionPolicy.RUNTIME)
+public @interface myamazingannotation {
+  
+}
+```
+
 Now lets add the annotation and our costum handler.
 ```java
 ModuleHandler YourHandler = new ModuleHandler("Package");
