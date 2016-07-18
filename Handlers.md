@@ -35,3 +35,10 @@ If you want more then just stringarguments for your handler you can use a Settin
     //handle your stuff here
     }
 ```
+
+Now to impliment our handler to our annotation
+```java
+ModuleHandler YourHandler = new ModuleHandler("Package");
+YourHandler.addAnnotation(myannotation.class, new myhandler()
+```
+
