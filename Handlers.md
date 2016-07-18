@@ -1,5 +1,5 @@
 Handlers are the bread and milk shake _(Hey im allowed to like milkshake right?)_ of ModuLR
-To add your own:
+#Making a new Handler
 Now we need a handler for our fancy new annotation (or we could use an existing one) Look in _ModuLR.Handlers_ for our prebuilt handlers
 
 ```java
