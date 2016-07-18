@@ -21,8 +21,7 @@ public enum Accounttype{
   Premium,
   nonpremium
 }
-``` you get the idea^
-
+``` 
 
 Now lets add the annotation and our costum handler.
 ```java
