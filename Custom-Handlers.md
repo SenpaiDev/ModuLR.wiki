@@ -2,7 +2,7 @@ Want to add even more features to this library but dont feel like forking and re
 
 
 First lets make your annotation.
-Make a new @interface in a new class file like this.
+Make a new @interface, heres an exmaple (Its worth mentioning that they dont REQUIRE to be in their own file but this is recommended)
 ```java
 package mywesomeproject.Myannotations;
 
@@ -22,6 +22,9 @@ public enum Accounttype{
   nonpremium
 }
 ``` 
+Now we need a handler for our fancy new annotation (or we could use an existing one _ModuLR.Handlers_)
+
+
 
 Now lets add the annotation and our costum handler.
 ```java
