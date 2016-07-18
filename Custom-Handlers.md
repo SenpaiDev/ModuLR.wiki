@@ -11,6 +11,18 @@ public @interface myamazingannotation {
   
 }
 ```
+if you want some more features / declarations for your annotation just add them like any other @interface!
+```java
+public @interface myamazingannotation {
+  String firstname();
+  Accounttype accounttype() default nonpremium;
+}
+public enum Accounttype{
+  Premium,
+  nonpremium
+}
+``` you get the idea^
+
 
 Now lets add the annotation and our costum handler.
 ```java
