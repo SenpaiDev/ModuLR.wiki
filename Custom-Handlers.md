@@ -2,7 +2,7 @@ Want to add even more features to this library but dont feel like forking and re
 
 
 Now lets add the annotation and our costum handler.
-``
+```java
 ModuleHandler YourHandler = new ModuleHandler("Package");
 YourHandler.addAnnotation(myannotation.class, new myhandler()
-``
+```
